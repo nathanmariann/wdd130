@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles/poll-form.css">
+    
+</head>
+
+<body>
+    <header>
+        <h1>WDD 130 | W5 HTML Form - User Poll</h1>
+    </header>
+    <form>
+        <fieldset>
+            <legend>User Contact Information</legend>
+            <!-- Traditional Form Input -->
+            <div class="form-item label-narrow">
+                <label for="fullname">FullName:</label>
+                <input type="text" id="fullname" name="fullname" required>
+            </div>
+            <div class="form-item label-narrow">
+                <label for="useremail">Email:</label>
+                <input type="email" id="useremail" name="useremail" required >
+            </div>
+            <!-- Inline label form version  -->
+            <!-- <label>Full Name: <input type="text" name="fullname" required></label>
+            <label>Email: <input type="email" name="useremail" required></label> -->
+        </fieldset>
+        <fieldset>  
+            <legend>User Questions?</legend>
+            <div class="form-item label-wide">
+                <label for="Browser">Select Your Favorite Internet Browser:</label>
+                <select name="Browser" id="Browser">
+                    <option value="Google">Google</option>
+                    <option value="Chrome">Chrome</option>
+                    <option value="FireFox">FireFox</option>
+                    <option value="Safari">Safari</option>
+                    <option value="Edge">Edge</option>
+                    <option value="Other">Other</option>
+                </select>
+            </div>
+            <div class="form-item label-wide"> 
+                <label for="pet">Do you have a household pet?</label>
+                <input type="checkbox" id="pet" name="pet">
+            </div>
+            <div class="form-item">
+                <label for="places">List the places you have lived:</label>
+                <textarea id="places" name="places" rows="7" placeholder="Castle Dale Utah, Price Utah, Helper Utah, Salt Lake City Utah, Tooele Utah, Woodland Washington Utah"></textarea>
+            </div>
+        </fieldset>
+        <button type="submit">Submit Poll</button>
+    </form>
+    <footer>
+        <p>&copy; 2026, Nathan Thomas, Washington, USA</p>
+    </footer>
+</body>
+</html>
