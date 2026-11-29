@@ -43,10 +43,20 @@ grid-template-columns: .33fr .67fr;
 grid-template-columns: .67fr .33fr;
 }
 
+.grid_column3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+    padding: 8px;
+}
+
 .grid_column5 {
     grid-template-columns: repeat(5, minmax(0, 1fr));
     gap: 5px;
     padding: 8px;
+}
+
+.contact_page {
+    color: var(--secondary-color);
 }
 
 body {
@@ -113,6 +123,11 @@ header nav {
     height: auto;
 }
 
+.contact_page h1 {
+    text-align: center;
+    padding: 10px;
+}
+
 h1,
 h2 {
     font-family: var(--heading-font);
@@ -135,6 +150,120 @@ h2 {
     padding: 5px;
     text-align: center;
 }
+
+.contact_page address {
+    text-align: center;
+    font-family: var(--body-font);
+    font-style: normal;
+    font-size: large;
+    padding: 16px;
+}
+
+.contact_page address a {
+    color: darkblue;
+    text-decoration: none;
+}
+
+.contact_layout {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: stretch;
+    justify-items: stretch;
+    gap: 20px;
+    padding: 16px;
+}
+
+.map iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 350px;
+    border: none;
+}
+
+.contact_form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-family: var(--body-font);
+    font-size: large;
+}
+
+.contact_form .form-item {
+    display: grid;
+    grid-template-columns: 85px 1fr;
+    align-items: center;
+    gap: 8px;
+}
+
+.contact_form input,
+.contact_form textarea,
+.contact_form button {
+    font-family: var(--body-font);
+    font-size: x-large;
+}
+
+.message_purpose {
+    border: none;
+    display: grid;
+    gap: 8px;
+}
+
+.message_purpose legend {
+    float: left;
+    width: 85px;
+    margin-right: 8px;
+}
+
+.radio_item,
+.checkbox_item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.message_item {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.message_item textarea {
+    min-height: 100px;
+}
+
+.contact_form button {
+    width: 100%;
+    padding: 10px;
+    background-color: var(--accent2-color);
+    color: var(--primary-color);
+    border: 1px solid var(--secondary-color);
+    border-radius: 4px;
+    font-weight: bold;
+    /* cursor: pointer; */
+}
+
+.contact_form button:hover {
+    background-color: var(--accent1-color);
+}
+
+.contact_page .grid_column3 figure {
+    width: 100%;
+    text-align: center;
+}
+
+.contact_page .grid_column3 img {
+    display: block;
+    width: 90%;
+    height: auto;
+    margin: 0 auto;
+}
+
+.contact_page .grid_column3 figcaption {
+    padding: 8px;
+    text-align: center;
+}
+
+
 
 .hero article img {
     float: right;

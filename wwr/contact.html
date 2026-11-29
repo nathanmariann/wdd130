@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Splash White Water Rafting</title>
+    <meta name="description" content="Contact Splash whitewater rafting and come experience a whitewater adventure for yourself.">
+    <meta name="author" content="Nathan Thomas">
+    <link rel="stylesheet" href="styles/rafting.css">
+</head>
+
+<body>
+    <header class="grid_container grid_column1-3">
+        <img src="images/z-splash.png" alt="Splash River Rafting Logo">
+        <nav class="flex_container">
+            <a class="flex_column" href="index.html">Home</a>
+            <a class="flex_column" href="about.html">About Us</a>
+            <a class="flex_column" href="trips.html">Trips</a>
+            <a class="flex_column" href="contact.html">Contact Us</a>
+        </nav>
+    </header>
+
+    <main class="contact_page">       
+        <h1>Splash White Water Rafting</h1>
+        <address>
+            10 Riverside Dr.<br>
+            White Salmon, Washington<br>
+            <a href="tel:+13602555555">1(360)255-5555</a><br>
+            <a href="mailto:info@splashpwhitewater.com">info@splashpwhitewater.com</a>
+        </address>
+        <div class="contact_layout grid_container">
+            <div class="map">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m26!1m12!1m3!1d68929.93353940397!2d-121.53604299001589!3d45.75503203142785!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m11!3e0!4m5!1s0x549611f9dd12a839%3A0x9788da3afa9f5eaa!2sWhite%20Salmon%2C%20Washington!3m2!1d45.7277747!2d-121.48669939999999!4m3!3m2!1d45.8050127!2d-121.48783619999999!5e0!3m2!1sen!2sus!4v1795901699069!5m2!1sen!2sus" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            </div>
+            <form class="contact_form">         
+                <div class="form-item">
+                    <label for="fullname">FullName:</label>
+                    <input type="text" id="fullname" name="fullname" required>
+                </div>
+                <div class="form_item">
+                    <label for="useremail">Email:</label>
+                    <input type="email" id="useremail" name="useremail" required >
+                </div>       
+                <fieldset class="message_purpose">
+                    <legend>Message Purpose</legend>
+                    <div class="radio-item">
+                        <input type="radio" id="general" 
+                            name="purpose" value="general" required>
+                        <label for="general">General Inquiry</label>
+                    </div>
+                    <div class="radio_item">
+                        <input type="radio" id="reservation" 
+                            name="purpose" value="reservation">
+                        <label for="reservation">Reservation Question</label>
+                    </div>
+                    <div class="radio_item">
+                        <input type="radio" id="suggestion" 
+                            name="purpose" value="suggestion">
+                        <label for="suggestion">Website Suggestion</label>
+                    </div>
+                </fieldset>
+                <div class="message_item">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message"
+                        placeholder="Type here" required></textarea>
+                </div>
+                <div class="checkbox_item">
+                    <input type="checkbox" id="newsletter" name="newsletter">
+                    <label for="newsletter">
+                        Please Subscribe me to the monthly newsletter
+                    </label>
+                </div>
+            <button type="submit">Get in Touch!</button>
+            </form>
+        </div>
+        <section>
+            <h2>Our Adventure Guides Await You!</h2>
+            <div class="grid_container grid_column3">
+                <figure>
+                    <img src="images/mary.webp" alt="best female guides">
+                    <figcaption>Mariann Thomas</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/arya.webp" alt="animal friendly guides">
+                    <figcaption>Arya Thomas</figcaption>
+                </figure>
+                <figure>   
+                <img src="images/nate.webp" alt="best male guides">
+                    <figcaption>Nathan Thomas</figcaption>
+                </figure> 
+                <address>
+                    <a href="mailto:mary@splashpwhitewater.com">mary@splashpwhitewater.com</a>
+                </address>
+                <address>
+                    <a href="mailto:arya@splashpwhitewater.com">arya@splashpwhitewater.com</a>
+                </address>
+                <address>
+                    <a href="mailto:nate@splashpwhitewater.com">nate@splashpwhitewater.com</a>
+                </address>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="grid_container grid_column3-1">
+        <p>&copy; 2026 Splash River Rafting, Nathan Thomas</p>
+        <nav class="socialmedia">
+            <a href="https://facebook.com">
+                <img src="images/facebook.webp" alt="facebook">
+            </a>
+            <a href="https://instagram.com">
+                <img src="images/instagram.webp" alt="instagram">
+            </a>
+            <a href="https://youtube.com">
+                <img src="images/youtube.webp" alt="youtube">
+            </a>
+        </nav>
+    </footer>
+</body>
+
+</html>
